@@ -1,0 +1,4 @@
+$ node_modules/eslint/bin/eslint.js src --ext .js
+
+Exit code: 0
+ESLint completed with no problems.
